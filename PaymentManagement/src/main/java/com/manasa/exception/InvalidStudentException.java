@@ -1,0 +1,8 @@
+package com.manasa.exception;
+
+public class InvalidStudentException extends RuntimeException {
+
+	public InvalidStudentException(String message) {
+		super(message);
+	}
+}

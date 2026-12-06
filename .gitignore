@@ -1,0 +1,36 @@
+# Eclipse workspace and IDE metadata
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+.settings/
+.project
+.classpath
+
+# Compiled Java classes and build folders
+target/
+bin/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Hide sensitive Spring Boot configuration across all projects
+**/src/main/resources/application.properties
+**/src/main/resources/application-*.properties
+
+# Keep template configuration files visible
+!**/src/main/resources/example.properties
+!**/src/main/resources/application-example.properties
