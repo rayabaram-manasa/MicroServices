@@ -39,7 +39,7 @@ public class BatchController {
 	}
 	
 	@GetMapping("/{id}")
-	public ResponseEntity<BatchDetailsDTO> gerBatchById(@PathVariable Long id ){
+	public ResponseEntity<BatchDetailsDTO> getBatchById(@PathVariable Long id ){
 		
 		BatchDetailsDTO batchDetailsDTO = batchService.getBatchById(id);
 		return new ResponseEntity<BatchDetailsDTO>(batchDetailsDTO,HttpStatus.OK);

@@ -8,8 +8,10 @@ import org.springframework.transaction.annotation.Transactional;
 
 
 import com.manasa.builder.EnrollmentBuilder;
+import com.manasa.client.CourseClient;
 import com.manasa.client.StudentClient;
 import com.manasa.dao.EnrollmentRepository;
+import com.manasa.dto.BatchDetailsDTO;
 import com.manasa.dto.EnrollmentDetailsDTO;
 import com.manasa.dto.EnrollmentRequestDTO;
 import com.manasa.dto.StudentDetailsDTO;
@@ -31,11 +33,14 @@ public class EnrollmentServiceImpl implements EnrollmentService {
 	
 	private final StudentClient studentClient;
 	
+	private final CourseClient courseClient;
+	
 	@Override
 	public EnrollmentDetailsDTO addEnrollment(EnrollmentRequestDTO enrollmentRequestDTO) {
 		
 		ResponseEntity<StudentDetailsDTO> studentDetailsDTO = studentClient.getStudentById(enrollmentRequestDTO.studentId());
 		
+		ResponseEntity<BatchDetailsDTO> batchDetailsDTO = courseClient.getBatchById(enrollmentRequestDTO.batchId());
 //		System.out.println("====================================");
 //		System.out.println(studentDetailsDTO);
 //		

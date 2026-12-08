@@ -16,7 +16,7 @@ public class StudentClient {
 	private final RestClient restClient;
 	
 	public StudentClient(RestClient.Builder builder) {
-		this.restClient = builder.baseUrl("http://localhost:8081").build();
+		this.restClient = builder.baseUrl("http://STUDENTMANAGEMENT").build();
 	}
 	
 	public ResponseEntity<StudentDetailsDTO> getStudentById(Long studentId){
@@ -28,6 +28,7 @@ public class StudentClient {
 		        	   throw new InvalidStudentException("Student Not Found With id :" +studentId);
 		           } ) 
 		           .toEntity(StudentDetailsDTO.class);
+//	               .body() for plain Data.... not for DTO's
 		
 	}
 }

@@ -31,8 +31,8 @@ public class GlobalExceptionHandler {
 		return buildErrorResponse(HttpStatus.BAD_REQUEST, ex.getMessage());
 	}
 	
-	@ExceptionHandler(InvalidStudentException.class)
-	public ResponseEntity<ErrorResponseDTO> handleInvalidStudent(InvalidStudentException ex) {
+	@ExceptionHandler({InvalidStudentException.class , InvalidBatchException.class})
+	public ResponseEntity<ErrorResponseDTO> handleInvalid(RuntimeException ex) {
 		return buildErrorResponse(HttpStatus.BAD_REQUEST, ex.getMessage());
 	}
 	
