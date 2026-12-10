@@ -41,7 +41,15 @@ public class EnrollmentServiceImpl implements EnrollmentService {
 		ResponseEntity<StudentDetailsDTO> studentDetailsDTO = studentClient.getStudentById(enrollmentRequestDTO.studentId());
 		
 		ResponseEntity<BatchDetailsDTO> batchDetailsDTO = courseClient.getBatchById(enrollmentRequestDTO.batchId());
-//		System.out.println("====================================");
+		
+		
+
+
+
+		
+		//Normal error thow before 		writing the error class in StudentClient.java
+		
+		//		System.out.println("====================================");
 //		System.out.println(studentDetailsDTO);
 //		
 //		if(studentDetailsDTO == null) {
